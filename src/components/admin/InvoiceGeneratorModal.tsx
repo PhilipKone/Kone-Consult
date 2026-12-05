@@ -38,7 +38,7 @@ export default function InvoiceGeneratorModal({ isOpen, onClose, activeSite, onI
         return d.toISOString().split('T')[0];
     });
     const [division, setDivision] = useState(activeSite || 'Kone Consult');
-    const [notes, setNotes] = useState('Payment is due within 30 days. You can pay online via Kone Pay.');
+    const [notes, setNotes] = useState('Payment is due within 30 days. Pay securely online at https://pay.codkon.com');
     
     const [items, setItems] = useState<InvoiceItem[]>([
         { description: 'PhD Research Contract - Initial Deposit', quantity: 1, unitPrice: 1500 }
@@ -93,7 +93,7 @@ export default function InvoiceGeneratorModal({ isOpen, onClose, activeSite, onI
             doc.text('Kone Consult', 140, 20);
             doc.text('Academic & Business Research', 140, 25);
             doc.text('info@koneconsult.com', 140, 30);
-            doc.text('consult.koneacademy.com', 140, 35);
+            doc.text('consult.codkon.com', 140, 35);
 
             // Divider line
             doc.setDrawColor(220, 220, 220);

@@ -218,7 +218,7 @@ const KonePayFinancials: React.FC<KonePayFinancialsProps> = ({ payments, totalRe
         
         setSendingInvoiceId(inv.id);
         
-        const payUrl = `${window.location.origin}/pay?division=${encodeURIComponent(inv.division)}&amount=${inv.totalAmount}&email=${encodeURIComponent(inv.clientEmail)}&name=${encodeURIComponent(inv.clientName)}&service=${encodeURIComponent(inv.items?.[0]?.description || 'Invoice Payment')}`;
+        const payUrl = `https://pay.codkon.com/?division=${encodeURIComponent(inv.division)}&amount=${inv.totalAmount}&email=${encodeURIComponent(inv.clientEmail)}&name=${encodeURIComponent(inv.clientName)}&service=${encodeURIComponent(inv.items?.[0]?.description || 'Invoice Payment')}&returnUrl=${encodeURIComponent(window.location.origin + '/')}`;
         
         const emailBody = `Dear ${inv.clientName},\n\n` +
             `Please find the invoice summary below for your contract with Kone Consult:\n\n` +
