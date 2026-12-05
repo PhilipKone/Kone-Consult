@@ -23,6 +23,7 @@ const GSCTopBar: React.FC<GSCTopBarProps> = ({
     { id: 'kids.codkon.com', label: 'kids.codkon.com (STEM Education)', icon: '👶' },
     { id: 'code.codkon.com', label: 'code.codkon.com (Software & IDE)', icon: '💻' },
     { id: 'farms.codkon.com', label: 'farms.codkon.com (Agritech & Bio)', icon: '🌱' },
+    { id: 'pay.codkon.com', label: 'pay.codkon.com (Unified Checkout)', icon: '💳' },
     { id: 'academy.codkon.com', label: 'academy.codkon.com (Main Academy Hub)', icon: '🏛️' }
   ];
 

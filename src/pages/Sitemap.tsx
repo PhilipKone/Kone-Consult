@@ -118,9 +118,7 @@ const Sitemap: React.FC = () => {
                   <p className="consult-sitemap-desc">Dashboard for active clients to track deliverables, invoices, and message feeds.</p>
                 </div>
                 <div className="consult-sitemap-item">
-                  <a href="/pay" className="consult-sitemap-link">
-                    Kone Pay Invoice System
-                  </a>
+                  <a href="https://pay.codkon.com/" className="consult-sitemap-link" target="_blank" rel="noopener noreferrer">Kone Pay Unified Gateway <FaExternalLinkAlt className="consult-external-icon" /></a>
                   <p className="consult-sitemap-desc">Programmatic client payment interface for secure retainer settlements.</p>
                 </div>
                 <div className="consult-sitemap-item">

@@ -68,6 +68,7 @@ const Footer: React.FC = () => {
                         <a href="https://shop.codkon.com">Kone Shop</a>
                         <a href="https://warp.codkon.com">Kone Warp</a>
                         <a href="https://digital.codkon.com">Kone Digital</a>
+                        <a href="https://pay.codkon.com">Kone Pay</a>
                         <Link to="/sitemap" style={{ fontWeight: 'bold', color: '#58a6ff' }}>Subdomain Sitemap</Link>
                     </div>
                     <div className="link-group">
