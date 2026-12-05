@@ -18,7 +18,7 @@ const GSCTopBar: React.FC<GSCTopBarProps> = ({
   const [inspectUrl, setInspectUrl] = useState('');
 
   const domains = [
-    { id: 'sc-domain:koneacademy.io', label: 'sc-domain:koneacademy.io (Full Ecosystem)', icon: '🌐' },
+    { id: 'sc-domain:codkon.com', label: 'sc-domain:codkon.com (Full Ecosystem)', icon: '🌐' },
     { id: 'consult.codkon.com', label: 'consult.codkon.com (Consulting & Research)', icon: '📊' },
     { id: 'kids.codkon.com', label: 'kids.codkon.com (STEM Education)', icon: '👶' },
     { id: 'code.codkon.com', label: 'code.codkon.com (Software & IDE)', icon: '💻' },
@@ -90,7 +90,7 @@ const GSCTopBar: React.FC<GSCTopBarProps> = ({
         <input 
           type="text" 
           className="gsc-url-inspect-input"
-          placeholder="Inspect any URL in koneacademy.io (e.g. /services)"
+          placeholder="Inspect any URL in codkon.com (e.g. /services)"
           value={inspectUrl}
           onChange={(e) => setInspectUrl(e.target.value)}
         />

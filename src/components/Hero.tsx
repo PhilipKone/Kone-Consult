@@ -9,7 +9,7 @@ import './Hero.css';
 import prereviewSnapshot from '../assets/images/prereview-snapshot.png';
 
 const Hero: React.FC = () => {
-    // Real empirical data retrieved via CLI from Google Search Console API (sc-domain:koneacademy.io)
+    // Real empirical data retrieved via CLI from Google Search Console API (sc-domain:codkon.com)
     const [impressionsCount, setImpressionsCount] = useState<number>(219);
     const [clicksCount, setClicksCount] = useState<number>(11);
     const [chartData, setChartData] = useState([
@@ -156,7 +156,7 @@ const Hero: React.FC = () => {
                                     <span className="badge bg-primary bg-opacity-25 text-primary border border-primary border-opacity-25 mb-0 d-flex align-items-center gap-1">
                                         <span className="live-pulse me-1"></span> Live Firestore Telemetry
                                     </span>
-                                    <span className="small text-secondary font-monospace">sc-domain:koneacademy.io</span>
+                                    <span className="small text-secondary font-monospace">sc-domain:codkon.com</span>
                                 </div>
 
                                 {/* Metrics Summary Row */}

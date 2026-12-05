@@ -14,7 +14,7 @@ const GSCDashboard: React.FC = () => {
   const [sidebarCollapsed, setSidebarCollapsed] = useState(
     typeof window !== 'undefined' ? window.innerWidth < 992 : false
   );
-  const [selectedDomain, setSelectedDomain] = useState('sc-domain:koneacademy.io');
+  const [selectedDomain, setSelectedDomain] = useState('sc-domain:codkon.com');
   const [telemetryData, setTelemetryData] = useState(initialGSCData);
   const [isLiveSynced, setIsLiveSynced] = useState(false);
 
@@ -56,7 +56,7 @@ const GSCDashboard: React.FC = () => {
   }, []);
 
   // Filter queries and pages if a specific subdomain is selected
-  const isSpecificDomain = selectedDomain !== 'sc-domain:koneacademy.io';
+  const isSpecificDomain = selectedDomain !== 'sc-domain:codkon.com';
   
   const displayedPages = isSpecificDomain 
     ? telemetryData.pages.filter(p => p.page.includes(selectedDomain))
