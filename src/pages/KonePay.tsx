@@ -19,6 +19,7 @@ export default function KonePay() {
   }, []);
 
   useEffect(() => {
+    if (navigator.userAgent === 'ReactSnap') return;
     window.location.replace(targetUrl);
   }, [targetUrl]);
 
