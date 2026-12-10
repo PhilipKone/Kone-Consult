@@ -1,20 +1,13 @@
 {
   "summary": {
     "totalClicks": 41,
-    "totalImpressions": 1521,
-    "avgCtr": 2.7,
+    "totalImpressions": 1480,
+    "avgCtr": 2.77,
     "avgPosition": 7.1,
-    "dateRange": "2026-11-07 to 2026-12-07",
-    "lastUpdated": "12/9/2026"
+    "dateRange": "2026-11-08 to 2026-12-08",
+    "lastUpdated": "12/10/2026"
   },
   "timeline": [
-    {
-      "date": "2026-11-07",
-      "clicks": 0,
-      "impressions": 46,
-      "ctr": 0,
-      "position": 6.5
-    },
     {
       "date": "2026-11-08",
       "clicks": 0,
@@ -224,28 +217,35 @@
       "impressions": 10,
       "ctr": 0,
       "position": 6.9
+    },
+    {
+      "date": "2026-12-08",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 7
     }
   ],
   "queries": [
     {
       "query": "kone academy",
       "clicks": 15,
-      "impressions": 325,
-      "ctr": 4.62,
+      "impressions": 322,
+      "ctr": 4.66,
       "position": 3.2
     },
     {
       "query": "kone ai",
       "clicks": 2,
-      "impressions": 56,
-      "ctr": 3.57,
+      "impressions": 54,
+      "ctr": 3.7,
       "position": 4
     },
     {
       "query": "ainovel kone",
       "clicks": 1,
-      "impressions": 152,
-      "ctr": 0.66,
+      "impressions": 145,
+      "ctr": 0.69,
       "position": 3.9
     },
     {
@@ -258,9 +258,9 @@
     {
       "query": "ai kone",
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 12,
       "ctr": 0,
-      "position": 4.9
+      "position": 4.8
     },
     {
       "query": "conacadmy",
@@ -272,9 +272,9 @@
     {
       "query": "conecode",
       "clicks": 0,
-      "impressions": 16,
+      "impressions": 15,
       "ctr": 0,
-      "position": 5.1
+      "position": 5.3
     },
     {
       "query": "ghanaian pastries",
@@ -317,13 +317,6 @@
       "impressions": 3,
       "ctr": 0,
       "position": 7
-    },
-    {
-      "query": "kidutuskone",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 18
     },
     {
       "query": "knodes",
@@ -391,7 +384,7 @@
     {
       "query": "kone ainovel",
       "clicks": 0,
-      "impressions": 45,
+      "impressions": 38,
       "ctr": 0,
       "position": 4
     },
@@ -517,9 +510,9 @@
     {
       "query": "kone shop",
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 6,
       "ctr": 0,
-      "position": 6.6
+      "position": 5.8
     },
     {
       "query": "kone software",
@@ -576,29 +569,36 @@
       "impressions": 11,
       "ctr": 0,
       "position": 6.5
+    },
+    {
+      "query": "konea",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 26
     }
   ],
   "pages": [
     {
       "page": "https://www.koneacademy.io/",
       "clicks": 25,
-      "impressions": 536,
-      "ctr": 4.66,
+      "impressions": 530,
+      "ctr": 4.72,
       "position": 4.5
     },
     {
       "page": "https://ai.koneacademy.io/",
       "clicks": 5,
-      "impressions": 252,
-      "ctr": 1.98,
-      "position": 6.6
+      "impressions": 245,
+      "ctr": 2.04,
+      "position": 6.7
     },
     {
       "page": "https://kids.koneacademy.io/",
       "clicks": 3,
-      "impressions": 101,
-      "ctr": 2.97,
-      "position": 6.5
+      "impressions": 99,
+      "ctr": 3.03,
+      "position": 6.4
     },
     {
       "page": "https://digital.koneacademy.io/susans-pastries/",
@@ -610,8 +610,8 @@
     {
       "page": "https://shop.koneacademy.io/",
       "clicks": 2,
-      "impressions": 95,
-      "ctr": 2.11,
+      "impressions": 93,
+      "ctr": 2.15,
       "position": 6.6
     },
     {
@@ -624,16 +624,16 @@
     {
       "page": "https://consult.koneacademy.io/",
       "clicks": 1,
-      "impressions": 341,
-      "ctr": 0.29,
+      "impressions": 324,
+      "ctr": 0.31,
       "position": 3.8
     },
     {
       "page": "https://digital.koneacademy.io/",
       "clicks": 1,
-      "impressions": 60,
-      "ctr": 1.67,
-      "position": 3.3
+      "impressions": 54,
+      "ctr": 1.85,
+      "position": 3.1
     },
     {
       "page": "https://digital.koneacademy.io/ansah-delali/",
@@ -708,35 +708,35 @@
     {
       "page": "https://tech.koneacademy.io/",
       "clicks": 1,
-      "impressions": 137,
-      "ctr": 0.73,
-      "position": 5.4
+      "impressions": 135,
+      "ctr": 0.74,
+      "position": 5.3
     },
     {
       "page": "https://www.koneacademy.io/blog",
       "clicks": 1,
-      "impressions": 32,
-      "ctr": 3.13,
+      "impressions": 33,
+      "ctr": 3.03,
       "position": 6.2
     },
     {
       "page": "https://www.koneacademy.io/sitemap/",
       "clicks": 1,
-      "impressions": 47,
-      "ctr": 2.13,
-      "position": 10
+      "impressions": 45,
+      "ctr": 2.22,
+      "position": 9.3
     },
     {
       "page": "https://www.koneacademy.io/training/",
       "clicks": 1,
-      "impressions": 53,
-      "ctr": 1.89,
-      "position": 8.7
+      "impressions": 52,
+      "ctr": 1.92,
+      "position": 8.8
     },
     {
       "page": "https://code.koneacademy.io/",
       "clicks": 0,
-      "impressions": 123,
+      "impressions": 118,
       "ctr": 0,
       "position": 2.8
     },
@@ -792,9 +792,9 @@
     {
       "page": "https://kids.koneacademy.io/class-login/",
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 9,
       "ctr": 0,
-      "position": 7.8
+      "position": 7.4
     },
     {
       "page": "https://kids.koneacademy.io/coding/",
@@ -813,9 +813,9 @@
     {
       "page": "https://lab.koneacademy.io/",
       "clicks": 0,
-      "impressions": 108,
+      "impressions": 107,
       "ctr": 0,
-      "position": 3.3
+      "position": 3.4
     },
     {
       "page": "https://security.koneacademy.io/",
@@ -869,7 +869,7 @@
     {
       "page": "https://www.koneacademy.io/verify",
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 10,
       "ctr": 0,
       "position": 7.1
     }
@@ -878,55 +878,55 @@
     {
       "domain": "www.koneacademy.io",
       "clicks": 28,
-      "impressions": 714,
-      "ctr": 3.92
+      "impressions": 709,
+      "ctr": 3.95
     },
     {
       "domain": "digital.koneacademy.io",
       "clicks": 12,
-      "impressions": 130,
-      "ctr": 9.23
+      "impressions": 124,
+      "ctr": 9.68
     },
     {
       "domain": "ai.koneacademy.io",
       "clicks": 6,
-      "impressions": 254,
-      "ctr": 2.36
+      "impressions": 247,
+      "ctr": 2.43
     },
     {
       "domain": "kids.koneacademy.io",
       "clicks": 3,
-      "impressions": 129,
-      "ctr": 2.33
+      "impressions": 124,
+      "ctr": 2.42
     },
     {
       "domain": "shop.koneacademy.io",
       "clicks": 3,
-      "impressions": 118,
-      "ctr": 2.54
+      "impressions": 116,
+      "ctr": 2.59
     },
     {
       "domain": "consult.koneacademy.io",
       "clicks": 1,
-      "impressions": 341,
-      "ctr": 0.29
+      "impressions": 324,
+      "ctr": 0.31
     },
     {
       "domain": "tech.koneacademy.io",
       "clicks": 1,
-      "impressions": 137,
-      "ctr": 0.73
+      "impressions": 135,
+      "ctr": 0.74
     },
     {
       "domain": "code.koneacademy.io",
       "clicks": 0,
-      "impressions": 123,
+      "impressions": 118,
       "ctr": 0
     },
     {
       "domain": "lab.koneacademy.io",
       "clicks": 0,
-      "impressions": 108,
+      "impressions": 107,
       "ctr": 0
     },
     {
