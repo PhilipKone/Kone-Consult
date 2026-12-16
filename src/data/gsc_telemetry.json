@@ -1,9 +1,9 @@
 {
   "summary": {
     "totalClicks": 25,
-    "totalImpressions": 1042,
-    "avgCtr": 2.4,
-    "avgPosition": 7.7,
+    "totalImpressions": 1049,
+    "avgCtr": 2.38,
+    "avgPosition": 8,
     "dateRange": "2026-11-14 to 2026-12-14",
     "lastUpdated": "12/16/2026"
   },
@@ -217,15 +217,22 @@
       "impressions": 5,
       "ctr": 0,
       "position": 9.6
+    },
+    {
+      "date": "2026-12-14",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 17.9
     }
   ],
   "queries": [
     {
       "query": "kone academy",
       "clicks": 8,
-      "impressions": 217,
-      "ctr": 3.69,
-      "position": 3.9
+      "impressions": 219,
+      "ctr": 3.65,
+      "position": 4
     },
     {
       "query": "kone ai",
@@ -624,9 +631,9 @@
     {
       "page": "https://www.koneacademy.io/blog",
       "clicks": 1,
-      "impressions": 57,
-      "ctr": 1.75,
-      "position": 7.7
+      "impressions": 59,
+      "ctr": 1.69,
+      "position": 9
     },
     {
       "page": "https://code.koneacademy.io/",
@@ -806,17 +813,17 @@
     {
       "page": "https://www.koneacademy.io/verify",
       "clicks": 0,
-      "impressions": 28,
+      "impressions": 33,
       "ctr": 0,
-      "position": 7.7
+      "position": 7.5
     }
   ],
   "subdomains": [
     {
       "domain": "www.koneacademy.io",
       "clicks": 15,
-      "impressions": 497,
-      "ctr": 3.02
+      "impressions": 504,
+      "ctr": 2.98
     },
     {
       "domain": "ai.koneacademy.io",
